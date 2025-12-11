@@ -1,0 +1,26 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background-color: var(--background-body);
+}
+
+:root {
+  --background-body: rgb(242, 225, 252);
+  --background-header: rgb(251, 240, 255);
+  --background-footer: rgb(220, 204, 230);
+  --destaque-texto: crimson;
+  --cor-texto: black;
+}
+
+.darkmode {
+  --background-body: rgb(31, 26, 34);
+  --background-header: rgb(20, 19, 20);
+  --background-footer: rgb(36, 32, 39);
+  --destaque-texto: rgb(255, 26, 72);
+  --cor-texto: rgb(255, 255, 255);
+}
